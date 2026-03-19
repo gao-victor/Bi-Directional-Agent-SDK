@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Env
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Markdown (specs, notes, etc.)
+*.md
+!README.md
+
+# Claude
+.claude/
+
+# A2A assets
+Overview - A2A Protocol_files/
+a2a-samples/
